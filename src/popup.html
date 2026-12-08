@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>FFDB Companion</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <div class="ffdb-wrap">
+      <div class="ffdb-header">
+        <a class="ffdb-brand" href="https://ffdb.bd" target="_blank" rel="noopener noreferrer">
+          FFDB Companion
+        </a>
+        <button id="syncBtn" class="ffdb-sync-btn" type="button">Refresh Cache</button>
+      </div>
+      <input
+        id="searchInput"
+        class="ffdb-search"
+        type="search"
+        placeholder="Search scientific, English, or Bengali name..."
+        autofocus
+      />
+      <div id="statusText" class="ffdb-status">Loading local cache...</div>
+      <div id="results" class="ffdb-results"></div>
+    </div>
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>
